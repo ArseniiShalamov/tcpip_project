@@ -1,0 +1,5 @@
+msg_id,app_protocol,src_app,dst_app,src_port,dst_port,message,timestamp
+1,CHAT,Client1,Server,9001,9001,"Hi, this is Client1",0.000
+2,CHAT,Client1,Server,9001,9001,"How are you?",0.500
+3,CHAT,Client1,Server,9001,9001,"This is a chat message",1.000
+4,CHAT,Client1,Server,9001,9001,"Bye!",1.500

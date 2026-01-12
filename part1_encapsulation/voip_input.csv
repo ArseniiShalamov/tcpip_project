@@ -1,0 +1,5 @@
+msg_id,app_protocol,src_app,dst_app,src_port,dst_port,message,timestamp
+1,VOIP,Client2,Server,9002,9002,"VOICE_FRAME_1",0.000
+2,VOIP,Client2,Server,9002,9002,"VOICE_FRAME_2",0.020
+3,VOIP,Client2,Server,9002,9002,"VOICE_FRAME_3",0.040
+4,VOIP,Client2,Server,9002,9002,"VOICE_FRAME_4",0.060
